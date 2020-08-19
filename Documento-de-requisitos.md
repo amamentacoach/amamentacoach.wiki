@@ -15,7 +15,7 @@
 - Registrar perguntas do diário
 
 ### Diagrama de casos de uso
-![dcu](https://i.imgur.com/2YzbiBs.png)
+![dcu](https://i.imgur.com/q3hxaEw.png)
 
 ### Diagrama de entidade e relacionamento
 ![der](https://i.imgur.com/MVi8M6E.png)
