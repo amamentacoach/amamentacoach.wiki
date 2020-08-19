@@ -13,7 +13,10 @@
 - Registrar perguntas do diário
 
 ### Diagrama de casos de uso
-![diagrama](https://i.imgur.com/2YzbiBs.png)
+![dcu](https://i.imgur.com/2YzbiBs.png)
+
+### Diagrama de entidade e relacionamento
+![der](https://i.imgur.com/6bxDxBs.png)
 
 ### Métricas mensuráveis que definem sucesso de usabilidade
 
