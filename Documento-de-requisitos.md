@@ -16,7 +16,7 @@
 ![dcu](https://i.imgur.com/2YzbiBs.png)
 
 ### Diagrama de entidade e relacionamento
-![der](https://i.imgur.com/6bxDxBs.png)
+![der](https://i.imgur.com/MVi8M6E.png)
 
 ### Métricas mensuráveis que definem sucesso de usabilidade
 
