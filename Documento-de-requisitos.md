@@ -7,9 +7,11 @@
 - Exibir mensagens
 - Registrar ordenhas
 - Upload de foto do bebê
+- Upload de foto de momento com o pai
 - Exibir enquetes
 - Registrar enquetes
 - Exibir motivações
+- Exibir perguntas do diário
 - Registrar perguntas do diário
 
 ### Diagrama de casos de uso
@@ -18,12 +20,15 @@
 ### Diagrama de entidade e relacionamento
 ![der](https://i.imgur.com/MVi8M6E.png)
 
-### Métricas mensuráveis que definem sucesso de usabilidade
-
 ### Tecnologias envolvidas no desenvolvimento
+Para o desenvolvimento do **banco de dados** o sistema gerenciador de banco de dados utilizado será o **PostgreSQL** que é OpenSource.
+
+No **backend** utilizaremos **Typescript** englobado ao **Node.js** juntamente com os frameworks **Express** e **Knex.js**. O **Express** é um framework para aplicações web para **Node.js**, lançado como software livre e de código aberto sob a Licença MIT. É feito para otimizar a construção de aplicações web e API's. O **Knex.js** é um query builder para **Node.js** que é capaz de se conectar com o **PostgreSQL** e facilitar a manipulação do banco de dados.
+
+No **aplicativo mobile** será utilizado o **React Native** que é uma biblioteca **Javascript** criada pelo Facebook. É usada para desenvolver aplicativos para os sistemas **Android** e **IOS** de forma nativa sendo necessário o desenvolvimento de um único codigo para as duas plataformas.
 
 ### Tecnologias de plataforma do sistema
 
-### Arquitetura de interfaces
+O **banco de dados** e o **backend** em fase de desenvolvimento serão hospedados na plataforma [Heroku](www.hereoku.com) de forma gratuita. Já na fase de produção serão hospedados nos servidores da Universidade Estadual de Londrina (UEL).
 
-### Descrição e implicações de implantação
+O **aplicativo mobile** em fase de produção será compilado para **Android** e disponibilizado na loja virtual **Google Play** gratuitamente.
