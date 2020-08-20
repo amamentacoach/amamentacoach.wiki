@@ -31,4 +31,4 @@ No **aplicativo mobile** será utilizado o **React Native** que é uma bibliotec
 
 O **banco de dados** e o **backend** em fase de desenvolvimento serão hospedados na plataforma [Heroku](www.hereoku.com) de forma gratuita. Já na fase de produção serão hospedados nos servidores da Universidade Estadual de Londrina (UEL).
 
-O **aplicativo mobile** em fase de produção será compilado para **Android** e disponibilizado na loja virtual **Google Play** gratuitamente.
+O **aplicativo mobile** em fase de produção será compilado para **Android** e disponibilizado na loja virtual **Play Store** gratuitamente.
