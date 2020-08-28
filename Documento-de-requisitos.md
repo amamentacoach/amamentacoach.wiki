@@ -10,19 +10,19 @@
   </h4>
 
 ### Funcionalidades
-- Registrar dados das mães
-- Registrar questionário inicial
-- Registrar questionário de escala
-- Enviar mensagens
-- Exibir mensagens
-- Registrar ordenhas
-- Upload de foto do bebê
-- Upload de foto de momento com o pai
-- Exibir enquetes
-- Registrar enquetes
-- Exibir motivações
-- Exibir perguntas do diário
-- Registrar perguntas do diário
+1. Registrar dados das mães
+1. Registrar questionário inicial
+1. Registrar questionário de escala
+1. Enviar mensagens
+1. Exibir mensagens
+1. Registrar ordenhas
+1. Upload de foto do bebê
+1. Upload de foto de momento com o pai
+1. Exibir enquetes
+1. Registrar enquetes
+1. Exibir motivações
+1. Exibir perguntas do diário
+1. Registrar perguntas do diário
 
 ### Diagrama de casos de uso
 ![dcu](https://i.imgur.com/q3hxaEw.png)
