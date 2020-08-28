@@ -28,7 +28,7 @@
 ![dcu](https://i.imgur.com/q3hxaEw.png)
 
 ### Diagrama de entidade e relacionamento
-![der](https://i.imgur.com/zlwJbdc.png)
+![der](https://i.imgur.com/gBZzFih.png)
 
 ### Tecnologias envolvidas no desenvolvimento
 Para o desenvolvimento do **banco de dados** o sistema gerenciador de banco de dados utilizado será o **PostgreSQL** que é OpenSource.
