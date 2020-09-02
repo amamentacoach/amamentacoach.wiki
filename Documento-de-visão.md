@@ -6,7 +6,13 @@ A gravidez é um momento desafiador para todas as mães, entretando essas advers
 Tendo em vista a problemática o aplicativo AmamentaCoach busca simplificar o acesso a procedimentos necessários para cuidar de um bebê prematuro, enquanto ao mesmo tempo disponibiliza este conteúdo de forma personalizada para cada caso.
 
 ## Stakeholders
-Com base na descrição apresentada anteriormente os usuários do aplicativos são mães de bebês prematuros, as quais buscam aconselhamento profissional para cuidar da saúde de seu recém-nascido do melhor modo possível. Elas utilizarão o aplicativo através de seus celulares, descrevendo seu caso pessoal e recebendo mentoria que se encaixa ao quadro descrito, enquanto ao mesmo tempo é incentivada a persistir na tarefa de amamentar.
+Com base na descrição apresentada anteriormente os usuários do aplicativos se encontram nas seguintes categorias:
+
+* #### Mães de bebês prematuros
+Mães que buscam aconselhamento profissional para cuidar da saúde de seu recém-nascido prematuro do melhor modo possível. Elas utilizarão o aplicativo através de seus celulares, descrevendo seu caso pessoal e recebendo mentoria adequada ao quadro descrito, enquanto ao mesmo tempo são incentivadas a persistirem na tarefa de amamentar.
+
+* #### Pais de bebês prematuros
+Pais interessados em engajar nas dificuldades presentes ao cuidar de um bêbe prematuro poderão descrever sua participação durante o processo.
 
 ## Atividades que serão apoiadas
 Visando a interação proposta com os usuário o aplicativo terá de suportar diferentes atividades, entre elas estão:
