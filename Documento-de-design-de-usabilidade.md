@@ -11,9 +11,7 @@
     <a href="#cronograma">Cronograma</a> |
     <a href="#personas">Personas</a> |
     <a href="#wireframes">Wireframes</a> |
-    <a href="#cores">Cores</a> |
-    <a href="#tipografia">Tipografia</a> |
-    <a href="#imagens">Imagens</a> |
+    <a href="#guia">Guia de Estilo</a> |
     <a href="#protótipo">Protótipo</a>
   </h4>
 </div>
@@ -24,10 +22,9 @@
 
 ## Wireframes
 
-## Cores
 
-## Tipografia
+É possível visualizar os wireframes através [deste link](https://www.figma.com/file/qp69KIRZYgYnkLc7I2sp04/AmamentaCoach?node-id=67%3A2).
 
-## Imagens
+## Guia de Estilo
 
 ## Protótipo
