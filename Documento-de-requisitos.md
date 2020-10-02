@@ -58,21 +58,21 @@ Segue a lista na íntegra.
             5.5.1.  Listar depoimentos de usuarios. (Listar imagem da pessoa que deu o depoimento + texto do depoimento e data em carrossel (um depoimento por vez), ordenado por mais recente até mais antigo – inserir paginação) (ps.: possível retirar os post-its daqui para reduzir a complexidade)
             5.5.2.  Exibir tooltip com texto explicativo no primeiro acesso às mensagens
 
-        5.6. Emoções e Amamentação – Imagem + submenu com links de vídeos do YouTube (de preferencia exibir videos em viewport dentro do App), link para game ‘Faxina da Mente’ e link para ‘Caixinha da Distração’
+        5.6. Emoções e Amamentação – Imagem + submenu com links de vídeos do YouTube (de preferencia exibir videos em viewport dentro do App), link para atividade orientada (Cards com Frases das Expectativas) e link para ‘Caixinha da Distração’
             5.6.1.  [BAIXA] Caixinha da Distração – Exibir imagem de caixa com texto dentro + imagens de baloes de pensamento com links externos dentro
 
-        5.7. [MÉDIA] Jogos
-            5.7.1.  Game ‘Faxina da Mente’ 
-                5.7.1.1. Exibir textos de ‘Introdução/Tutorial’
-                5.7.1.2. Tela 1 – Exibir imagem fixa de background +  animação de imagens se movendo na frente (emoticons). Transição automatica para tela 2 após animação finalizar
-                5.7.1.3. Tela 2 – Animações de zoom, aparecer/desaparecer textos
-                5.7.1.4. Interação – Ao clicar e arrastar, o objeto (vassoura) deve seguir as coordenadas do touch. Ao tocar no box de colisão das mensagens exibidas, alterar coordenadas das mensagens junto com ou touch. Ao colidir com ‘Lixo’, checar qual é o tipo de mensagem que está sendo carragada – se for uma mensagem ‘positiva’, executar som de ‘erro’ e reposicionar mensagem no local original. Se for uma mensagem ‘negativa’, executar som de aplausos e deletar a mensagem
-                5.7.1.5. Ao deletar a última mensagem negativa, o usuário vence o jogo. Exibir animação de vitória
+        ~~5.7. [MÉDIA] Jogos
+            ~~5.7.1.  Game ‘Faxina da Mente’ 
+                ~~5.7.1.1. Exibir textos de ‘Introdução/Tutorial’
+                ~~5.7.1.2. Tela 1 – Exibir imagem fixa de background +  animação de imagens se movendo na frente (emoticons). Transição automatica para tela 2 após animação finalizar
+                ~~5.7.1.3. Tela 2 – Animações de zoom, aparecer/desaparecer textos
+                ~~5.7.1.4. Interação – Ao clicar e arrastar, o objeto (vassoura) deve seguir as coordenadas do touch. Ao tocar no box de colisão das mensagens exibidas, alterar coordenadas das mensagens junto com ou touch. Ao colidir com ‘Lixo’, checar qual é o tipo de mensagem que está sendo carragada – se for uma mensagem ‘positiva’, executar som de ‘erro’ e reposicionar mensagem no local original. Se for uma mensagem ‘negativa’, executar som de aplausos e deletar a mensagem
+                ~~5.7.1.5. Ao deletar a última mensagem negativa, o usuário vence o jogo. Exibir animação de vitória
 
         5.8. [BAIXA] Mais Informações – Sub-menu 
             5.8.1.  Como meu leite é produzido? – Texto + GIFs (incluir fonte/referência dos GIFs) 
             5.8.2.  Benefícios do Canguru. – Listar links para vídeos do YouTube (preferencialmente abrir videos em viewport dentro do App) 
-            5.8.3.  Você sabe o que é Resiliência? – Link para vídeo do YouTube (preferencialmente abrir videos em viewport dentro do App)
+            5.8.3.  [ALTA] Você sabe o que é Resiliência? – Link para vídeo do YouTube (preferencialmente abrir videos em viewport dentro do App)
                 5.8.3.1. Exibir carrossel de imagens + texto abaixo do vídeo (considerar fazer isso ao invés de mudar para carrossel após termino do video, pois adicionaria mais complexidade checar pelo momento do término do vídeo)
                 5.8.3.2. Links na imagem com navegação condicional – Navegar para forms do Diario caso usuario ainda nao tenha acessado o diario no dia, navegar para outros locais caso contrario (ver slide 54)
             5.8.4.  [MÉDIA] Participação do Pai.
