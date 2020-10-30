@@ -18,10 +18,10 @@
 ## Personas
 
 ### Persona 1: Amanda Lopes
-![Persona 1: Amanda Lopes]()
+![Persona 1: Amanda Lopes](/imagens/persona_amanda_lopes.png)
 
 ### Persona 2: Jordana Cardoso
-![Persona 2: Jordana Cardoso]()
+![Persona 2: Jordana Cardoso](/imagens/persona_jordana_cardoso.png)
 
 ## Wireframes
 
@@ -29,7 +29,7 @@
 
 ## Guia de Estilo
 
-![Guia de Estilo]()
+![Guia de Estilo](/imagens/style_guide.png)
 
 ## Protótipo
 
