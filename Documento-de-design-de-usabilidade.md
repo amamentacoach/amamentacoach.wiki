@@ -18,10 +18,10 @@
 ## Personas
 
 ### Persona 1: Amanda Lopes
-![Persona 1: Amanda Lopes](amamentacoach.wiki/imagens/persona_amanda_lopes.png)
+![Persona 1: Amanda Lopes](https://github.com/joao-alex/amamentacoach/wiki/imagens/persona_amanda_lopes.png)
 
 ### Persona 2: Jordana Cardoso
-![Persona 2: Jordana Cardoso](amamentacoach.wiki/imagens/persona_jordana_cardoso.png)
+![Persona 2: Jordana Cardoso](https://github.com/joao-alex/amamentacoach/wiki/imagens/persona_jordana_cardoso.png)
 
 ## Wireframes
 
@@ -29,7 +29,7 @@
 
 ## Guia de Estilo
 
-![Guia de Estilo](amamentacoach.wiki/imagens/style_guide.png)
+![Guia de Estilo](https://github.com/joao-alex/amamentacoach/wiki/imagens/style_guide.png)
 
 ## Protótipo
 
