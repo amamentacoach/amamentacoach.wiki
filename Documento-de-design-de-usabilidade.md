@@ -31,6 +31,16 @@
 
 ![Guia de Estilo](https://github.com/joao-alex/amamentacoach/wiki/imagens/style_guide.png)
 
+| Família Tipográfica | Estilo   | Tamanho | Aplicação                                                   |
+|---------------------|----------|---------|-------------------------------------------------------------|
+| Manjari             | Bold     | 20      | Título - tela Início                                        |
+| Manjari             | Bold     | 18      | Títulos - demais telas                                      |
+| Manjari             | Regular  | 14      | Títulos - itens TabBar                                      |
+| Open Sans           | Regular  | 16      | Textos Subtítulos - item da lista                           |
+| Open Sans           | Bold     | 16      | Textos clicáveis e textos em botões                         |
+| Open Sans           | SemiBold | 16      | Títulos - item da lista                                     |
+| Open Sans           | Regular  | 14      | Títulos - campos de preenchimento Textos - itens de enquete |
+
 ## Protótipo
 
 É possível visualizar o protótipo final através [deste link](https://www.figma.com/file/DICY0KmNhUQa5Nedpkedyu/TCC?node-id=67%3A3).
