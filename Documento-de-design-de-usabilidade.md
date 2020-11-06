@@ -20,6 +20,7 @@
 
 ## Guia de Estilo
 
+### Cores
 ![Guia de Estilo](https://github.com/joao-alex/amamentacoach/wiki/imagens/style_guide.png)
 
 ### Tipografia
@@ -35,6 +36,13 @@
 | Open Sans           | Bold     | 16      | Textos clicáveis e textos em botões                         |
 | Open Sans           | SemiBold | 16      | Títulos - item da lista                                     |
 | Open Sans           | Regular  | 14      | Títulos - campos de preenchimento Textos - itens de enquete |
+
+### Ícones
+- [Evericons](https://www.figma.com/file/hmKqRrQTRCkleTw5GQJrdq/Evericons-Copy?node-id=0%3A1)
+- ["Free Icon Set" - Maternidade](https://www.figma.com/file/lKDUhUZkxZ5ElBYZ2lDY2p/free_icon_set)
+
+### Imagens
+- [Drive com as imagens](https://drive.google.com/drive/folders/1uik5bObS0xjhyzb2g-cIFoWUUKeMPSbw?usp=sharing)
 
 ## Protótipo
 
