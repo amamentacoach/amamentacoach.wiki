@@ -6,15 +6,6 @@
   <i>Documentação da etapa de design do aplicativo AmamentaCoach.</i><br>
 </p>
 
-<div align="center">
-  <h4>
-    <a href="#personas">Personas</a> |
-    <a href="#wireframes">Wireframes</a> |
-    <a href="#guia">Guia de Estilo</a> |
-    <a href="#protótipo">Protótipo</a>
-  </h4>
-</div>
-
 ## Personas
 
 ### Persona 1: Amanda Lopes
