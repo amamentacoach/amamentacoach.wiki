@@ -22,6 +22,10 @@
 
 ![Guia de Estilo](https://github.com/joao-alex/amamentacoach/wiki/imagens/style_guide.png)
 
+### Tipografia
+- [Manjari](https://fonts.google.com/specimen/Manjari?query=manjari)
+- [Open Sans](https://fonts.google.com/specimen/Open+Sans?query=open+sans)
+
 | Família Tipográfica | Estilo   | Tamanho | Aplicação                                                   |
 |---------------------|----------|---------|-------------------------------------------------------------|
 | Manjari             | Bold     | 20      | Título - tela Início                                        |
