@@ -21,7 +21,7 @@
 ## Guia de Estilo
 
 ### Cores
-![Guia de Estilo](https://github.com/joao-alex/amamentacoach/wiki/imagens/style_guide.png)
+![Paleta de Cores](https://github.com/joao-alex/amamentacoach/wiki/imagens/paleta_de_cores.png)
 
 ### Tipografia
 - [Manjari](https://fonts.google.com/specimen/Manjari?query=manjari)
