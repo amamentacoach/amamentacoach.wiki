@@ -46,4 +46,4 @@
 
 ## Protótipo
 
-É possível visualizar o protótipo final através [deste link](https://www.figma.com/file/DICY0KmNhUQa5Nedpkedyu/TCC?node-id=67%3A3).
+É possível visualizar o protótipo final através [deste link](https://www.figma.com/file/qp69KIRZYgYnkLc7I2sp04/AmamentaCoach?node-id=311%3A59).
